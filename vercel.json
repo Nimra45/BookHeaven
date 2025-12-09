@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "public": true,
+  "rewrites": [
+    { 
+      "source": "/images/(.*)", 
+      "destination": "/images/$1" 
+    }
+  ],
+  "headers": [
+    {
+      "source": "/images/(.*)\\.png",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "image/png"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)\\.jpg",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)\\.webp",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "image/webp"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)\\.avif",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "image/avif"
+        }
+      ]
+    }
+  ]
+}
